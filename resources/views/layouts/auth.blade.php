@@ -6,7 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    @vite(['resources/css/app.css', 'resources/js/app.ts', 'resources/js/modules/auth.ts'])
+    @vite(
+    [
+        'resources/css/app.css', 
+        'resources/js/app.ts', 
+        'resources/js/auth/index.ts',
+        'resources/css/modules/auth.css'
+        ])
 
     @stack('styles')
 

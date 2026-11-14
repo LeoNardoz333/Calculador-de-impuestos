@@ -22,14 +22,14 @@ Route::get('/', function () {
 #- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - auth - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 Route::prefix('auth')->name('auth.')->group(function () {
     #Users authentication
-    Route::view('login', 'auth.login.index')->name('login');
+    Route::view('login', 'auth.login.index')->name('login.index');
 
-    Route::post('login', [AuthController::class, 'login'])->name('login');
+    Route::post('login', [AuthController::class, 'login'])->name('login.store');
 
     #Sign up
-    Route::view('sign-up', 'auth.register.index')->name('register');
+    Route::view('sign-up', 'auth.register.index')->name('register.index');
 
-    Route::post('sign-up', [AuthController::class, 'register'])->name('register');
+    Route::post('sign-up', [AuthController::class, 'register'])->name('register.store');
 
     # Logout
     Route::post('logout', [AuthController::class, 'logout'])->name('logout');

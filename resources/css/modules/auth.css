@@ -3,7 +3,7 @@
 }
 /* #region classes*/
 /* Login */
-.bg-auth {
+.bg-login {
     background-color: var(--color-primary-background);
 }
 

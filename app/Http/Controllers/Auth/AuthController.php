@@ -21,7 +21,7 @@ class AuthController extends Controller
         ]);
 
         return redirect()
-            ->route('auth.login.form')
+            ->route('auth.login.index')
             ->with('success', 'Usuario registrado exitosamente. Por favor, inicie sesión.');
     }
 
@@ -51,18 +51,22 @@ class AuthController extends Controller
             $request->session()->regenerate();
             $user = Auth::user();
 
-            return match ($user->role) {
-                UserRole::ADMIN => redirect()->intended('admins.dashboard'),
+            $redirect = match ($user->role) {
+                UserRole::ADMIN => redirect()->intended(route('admins.dashboard')),
                 UserRole::TAXPAYER => redirect()->route('users.dashboard'),
                 UserRole::ACCOUNTANT => redirect()->route('accountants.dashboard'),
-                
-                default => tap(Auth::logout(), fn() =>
-                    back()->withErrors(['login' => 'Rol inválido.'])
-                ),
+                default => null,
             };
+
+            if ($redirect == null) {
+                Auth::logout();
+                
+                $request = session()->invalidate();
+                $request = session()->regenerateToken();
+            }
         }
 
-        RateLimiter::hit($key, 60);
+        RateLimiter::hit($key, 120);
         return back()->withErrors(['login' => 'Las credenciales son incorrectas.']);
     }
 

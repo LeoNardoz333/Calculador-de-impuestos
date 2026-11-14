@@ -1,4 +1,4 @@
-<form method="POST" action="{{ route('auth.login') }}" class="w-100">
+<form method="POST" action="{{ route('auth.login.store') }}" class="w-100">
     @csrf
     <div class="text-center mt-2 mb-3">
         <h2 class="fw-bold">Inicio de sesión</h2>

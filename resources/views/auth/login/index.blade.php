@@ -7,7 +7,7 @@
 
     <p class="text-center mt-2">
         ¿No tienes una cuenta?
-        <a href="{{ route('register.form') }}">
+        <a href="{{ route('auth.register.index') }}">
             Regístrate aquí
         </a>
     </p>

@@ -41,7 +41,7 @@
 
             <div class="row mt-4 d-flex justify-content-between align-items-center flex-column flex-md-row">
                 <div class="col-12 col-md-auto mb-2 mb-md-0 text-center">
-                    <x-form.go-back-button :href="{{ route('auth.login') }}">
+                    <x-form.go-back-button :href="{{ route('auth.login.index') }}">
                         Regresar
                     </x-form.go-back-button>
                 </div>
