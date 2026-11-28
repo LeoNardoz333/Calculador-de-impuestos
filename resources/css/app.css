@@ -1,4 +1,6 @@
 @import "./utils/variables.css";
+@import "./utils/fonts.css";
+@import "./utils/utilities.css";
 
 @import 'bootstrap/dist/css/bootstrap.min.css';
 
@@ -10,3 +12,7 @@
 @import "./elements/navbars.css";
 @import "./elements/sidebars.css";
 @import "./elements/texts.css";
+
+body {
+    font-family: var(--font-family-primary);
+}

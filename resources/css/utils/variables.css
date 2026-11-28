@@ -28,4 +28,9 @@
     --color-danger: rgb(185, 5, 5);
     --color-danger-hover: red;
     --color-danger-text-shadow: rgba(156, 0, 0, 0.41);
+
+    --font-family-primary: 'Rubik', sans-serif;
+    --font-family-secondary: 'Poppins', sans-serif;
+    --font-family-tertiary: 'Roboto', sans-serif;
+    --font-family-code: 'Fira Code', monospace;
 }
