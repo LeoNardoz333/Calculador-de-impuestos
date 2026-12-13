@@ -1,0 +1,29 @@
+/* #region Sizing */
+
+.square-20px {
+    width: 20px !important;
+    height: 20px !important;
+}
+
+.min-h-50px {
+    min-height: 50px;
+}
+
+/* #endregion */
+
+/* #region Borders */
+
+.rounded-12px {
+    border-radius: 12px !important;
+}
+
+/* #endregion */
+
+/* #region Effects */
+
+.glass-container {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* #endregion */

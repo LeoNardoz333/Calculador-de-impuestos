@@ -18,7 +18,8 @@
 
         <input type="{{ $type }}" name="{{ $name }}" id="{{ $name }}"
             placeholder="{{ $placeholder }}" value="{{ old($name) }}"
-            {{ $attributes->class(['form-control', 'app-form-input', 'is-invalid' => $errors->has($name)]) }}>
+            {{ $attributes->class(['form-control', 'app-form-input', 'rounded-12px', 
+            'is-invalid' => $errors->has($name)]) }}>
 
         @error($name)
             <div class="invalid-feedback d-block">{{ $message }}</div>

@@ -33,4 +33,15 @@
     --font-family-secondary: 'Poppins', sans-serif;
     --font-family-tertiary: 'Roboto', sans-serif;
     --font-family-code: 'Fira Code', monospace;
+
+    --color-text-primary: rgb(28, 48, 34);
+    --color-text-secondary: rgb(49, 179, 90);
+    --color-text-tertiary: rgb(0, 0, 0);
+    --color-text-navbar: rgb(255, 255, 255);
+    --color-text-navbar-hover: rgb(49, 179, 90);
+    --color-text-navbar-active: rgb(49, 179, 90);
+    --color-text-sidebar: rgb(33, 134, 65);
+    --color-text-danger: rgb(185, 5, 5);
+    --color-text-form-label: rgb(33, 134, 65);
+    --color-text-form-placeholder: rgb(169, 169, 169);
 }

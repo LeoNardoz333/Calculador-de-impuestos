@@ -21,11 +21,15 @@
         <div class="position-relative">
             <input type="password" name="{{ $name }}" id="{{ $name }}"
                 placeholder="{{ $placeholder }}"
-                {{ $attributes->class(['form-control', 'app-form-input', 'is-invalid' => $errors->has($name)]) }}>
+                {{ $attributes->class(['form-control', 'app-form-input', 'rounded-12px', 
+                'is-invalid' => $errors->has($name)]) }}>
 
             <button class="{{ $buttonClass }} icon-button" type="button" id="{{ $name }}Toggle"
                 aria-label="{{ $buttonLabel }}">
-                <i class="{{ $iconClass }} app-password-icon" id="{{ $name }}ToggleIcon"></i>
+                <i class="{{ $iconClass }} app-password-icon" 
+                    id="{{ $name }}ToggleIcon"
+                    aria-hidden="true">
+                </i>
             </button>
         </div>
 

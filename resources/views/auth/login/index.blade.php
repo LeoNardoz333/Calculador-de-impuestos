@@ -5,7 +5,7 @@
 @section('content')
     @include('auth.login._form')
 
-    <p class="text-center mt-2">
+    <p class="text-center mt-3">
         ¿No tienes una cuenta?
         <a href="{{ route('auth.register.index') }}">
             Regístrate aquí

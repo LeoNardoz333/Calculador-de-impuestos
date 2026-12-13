@@ -1,6 +1,7 @@
 .primary-button {
     background-color: var(--color-primary);
     padding: 0.375rem 1.7rem;
+    color: white;
     font-weight: 600;
     font-size: 1rem;
     box-shadow:

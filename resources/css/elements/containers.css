@@ -12,6 +12,13 @@
     grid-template-columns: 1fr 1fr;
     gap: 1.5rem;
 }
+
+.app-group-form-input-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: .25rem;
+}
 /* #endregion */
 
 /* #region Responsive */

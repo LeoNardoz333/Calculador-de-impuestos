@@ -19,11 +19,11 @@
     <title>@yield('title', config('app.name'))</title>
 </head>
 
-<body class="bg-login h-100">
+<body class="auth-page bg-login h-100">
     <div class="d-flex flex-column min-vh-100">
 
         <main class="flex-grow-1 d-flex justify-content-center align-items-center">
-                <div class="@yield('container-class', 'app-form-container form-login-container')">
+                <div class="@yield('container-class', 'app-form-container form-login-container glass-container')">
                     <x-alert />
                     
                     <div class="mb-2">

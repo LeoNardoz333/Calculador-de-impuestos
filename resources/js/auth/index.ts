@@ -1,9 +1,11 @@
 import { hideAlert, togglePasswordVisibility } from '../utils';
 
+import "../../css/modules/auth.css";
+
 document.addEventListener("DOMContentLoaded", () => {
 
     const button =
-        document.getElementById("togglePassword");
+        document.getElementById("passwordToggle");
 
     if (!(button instanceof HTMLButtonElement)) {
         return;
@@ -12,8 +14,8 @@ document.addEventListener("DOMContentLoaded", () => {
     button.addEventListener("click", () => {
         togglePasswordVisibility(
             "password",
-            "togglePassword",
-            "iconPassword"
+            "passwordToggle",
+            "passwordToggleIcon"
         );
     });
 

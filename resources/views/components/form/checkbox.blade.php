@@ -1,9 +1,9 @@
 @props([
     'name',
     'label' => null,
-    'labelClass' => 'form-check-label pt-2 mb-1',
+    'labelClass' => 'form-check-label ms-1',
     'containerClass' => 'col-12',
-    'groupClass' => 'app-group-form-input mb-1',
+    'groupClass' => 'app-group-form-input-row align-items-center',
 ])
 
 <div class="{{ $containerClass }}">
