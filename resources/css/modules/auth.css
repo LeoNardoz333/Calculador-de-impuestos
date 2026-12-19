@@ -4,11 +4,28 @@ body {
     font-family: var(--font-family-primary);
 }
 
+a {
+    color: var(--color-primary);
+}
+
+input[type="checkbox"].form-check-input:checked {
+    accent-color: var(--color-primary);
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+input[type="checkbox"].form-check-input:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 0.25rem var(--color-input-focus-shadow);
+}
+
 /* #region classes*/
 
 .auth-page {
     --color-primary-background: rgb(231, 247, 239);
     --color-primary-form-background: rgb(255, 255, 255, 0.55);
+    --color-primary-form-shadow: rgba(0, 27, 8, 0.12);
 }
 
 /* #region Login */
@@ -61,9 +78,9 @@ body {
 
 .form-login-container {
     background-color: var(--color-primary-form-background) !important;
-    border: 3px solid rgba(255, 255, 255, 0.65);
+    border: 3px solid rgba(255, 255, 255, 0.68);
     border-radius: 27px;
-    box-shadow: 6px 6px 2px var(--color-primary-box-shadow);
+    box-shadow: 6px 6px 4px var(--color-primary-form-shadow);
     padding: 7rem 2.5rem .8rem 2.5rem;
 }
 

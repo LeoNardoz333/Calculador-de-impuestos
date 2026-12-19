@@ -11,6 +11,7 @@
 
 .primary-button:hover {
     background-color: var(--color-primary-hover);
+    color: white;
 }
 
 .go-back-button {

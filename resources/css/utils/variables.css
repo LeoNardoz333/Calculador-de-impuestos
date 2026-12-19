@@ -1,12 +1,12 @@
 :root {
-    --color-primary: rgb(33, 134, 65);
-    --color-primary-hover: rgb(49, 179, 90);
+    --color-primary: rgb(33, 134, 92);
+    --color-primary-hover: rgb(41, 167, 117);
     --color-primary-shadow: rgba(0, 110, 35, 0.15);
     --color-primary-input-icon: #57866c;
     --color-primary-navbar-icon: rgb(59, 129, 81);
     --color-primary-background: rgb(245, 245, 245);
     --color-primary-form-background: rgb(255, 255, 255);
-    --color-primary-form-shadow: rgba(0, 110, 35, 0.05);
+    --color-primary-form-shadow: rgba(0, 27, 8, 0.1);
 
     --color-input-placeholder: rgb(169, 169, 169);
     --color-input-focus-border: rgb(33, 134, 65);
@@ -37,6 +37,7 @@
     --color-text-primary: rgb(28, 48, 34);
     --color-text-secondary: rgb(49, 179, 90);
     --color-text-tertiary: rgb(0, 0, 0);
+    --color-text-link: rgb(5, 100, 61);
     --color-text-navbar: rgb(255, 255, 255);
     --color-text-navbar-hover: rgb(49, 179, 90);
     --color-text-navbar-active: rgb(49, 179, 90);

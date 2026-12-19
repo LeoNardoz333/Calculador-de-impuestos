@@ -40,6 +40,10 @@
     padding-right: .55rem;
 }
 
+.app-password-icon:hover {
+    color: var(--color-primary-hover);
+}
+
 .navbar-user-icon {
     font-size: 33px;
     line-height: 1;

@@ -7,7 +7,7 @@
     'groupClass' => 'app-group-form-input mb-1',
     'buttonClass' => 'absolute-input-icon end-0',
     'buttonLabel' => 'Mostrar/ocultar contraseña',
-    'iconClass' => 'bi bi-eye-slash',
+    'iconClass' => 'bi bi-eye-slash-fill',
 ])
 
 <div class="{{ $containerClass }}">
