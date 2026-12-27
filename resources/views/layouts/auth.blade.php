@@ -23,10 +23,10 @@
     <div class="d-flex flex-column min-vh-100">
 
         <main class="flex-grow-1 d-flex justify-content-center align-items-center">
-                <div class="@yield('container-class', 'app-form-container form-login-container glass-container')">
+                <div class="@yield('container-class', 'auth-form-container glass-container')">
                     <x-alert />
                     
-                    <div class="mb-2">
+                    <div>
                         @yield('content')
                     </div>
                 </div>

@@ -2,7 +2,7 @@
 .app-form-container {
     background-color: var(--color-primary-form-background);
     border-radius: 10px;
-    box-shadow: 8px 8px 2px var(--color-primary-form-shadow);
+    box-shadow: 7px 7px 3px var(--color-primary-form-shadow);
     padding-left: 2.93rem;
     padding-right: 2.93rem;
 }

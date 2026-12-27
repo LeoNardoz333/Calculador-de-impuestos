@@ -2,6 +2,8 @@
 
 @section('title', 'Inicio de sesión')
 
+@section('container-class', 'auth-form-container glass-container form-login-container')
+
 @section('content')
     @include('auth.login._form')
 
